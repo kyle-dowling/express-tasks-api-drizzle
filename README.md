@@ -29,7 +29,12 @@ A production-hardened, multi-tenant REST API built with **Node.js**, **Express 5
 | `PATCH` | `/api/tasks/:id` | Bearer | Update task title or completion status |
 | `DELETE` | `/api/tasks/:id` | Bearer | Delete a task |
 
+
+The API will be available at `http://localhost:3000` (verify with `GET /health`).
+
 ## Local Setup
+
+### Option 1: Manual Setup
 
 1. **Clone & install dependencies**
    ```bash
@@ -50,3 +55,13 @@ A production-hardened, multi-tenant REST API built with **Node.js**, **Express 5
    npm test         # Run Vitest + Supertest integration suite
    npm run build    # Compile TypeScript to dist/
    ```
+
+### Option 2: Using Docker
+
+Spin up the API and a local PostgreSQL 17 instance with automatic Drizzle migrations applied on startup:
+
+```bash
+git clone https://github.com/kyle-dowling/express-tasks-api-drizzle.git
+cd express-tasks-api-drizzle
+docker compose up --build
+```
