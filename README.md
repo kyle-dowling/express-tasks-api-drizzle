@@ -15,6 +15,7 @@ A production-hardened, multi-tenant REST API built with **Node.js**, **Express 5
 - **Database**: PostgreSQL, Drizzle ORM, Drizzle Kit (schema migrations)
 - **Validation & Security**: Zod, `jsonwebtoken`, `bcrypt`, `helmet`, `cors`, `express-rate-limit`
 - **Testing**: Vitest, Supertest
+- **Containerization**: Docker, Docker Compose
 
 ## API Endpoints
 
